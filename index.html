@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>kike.loc.cc</title>
+<meta name="description" content="kike.loc.cc — 托管于 GitHub Pages">
+<style>
+  :root {
+    --bg: #f7f6f3;
+    --fg: #1c1c1a;
+    --muted: #6b6b66;
+    --line: #e0ded8;
+    --accent: #2f6f4e;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14161a;
+      --fg: #e8e6e1;
+      --muted: #9a9a94;
+      --line: #2a2d33;
+      --accent: #6cc79a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.7 -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  }
+  main { width: 100%; max-width: 620px; }
+  h1 {
+    margin: 0 0 8px;
+    font-size: clamp(28px, 6vw, 44px);
+    letter-spacing: -0.02em;
+  }
+  .dot { color: var(--accent); }
+  p { color: var(--muted); margin: 0 0 24px; }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 24px 0; }
+  ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 14px; }
+  li { margin: 6px 0; }
+  code {
+    font-family: ui-monospace, Consolas, monospace;
+    font-size: 13px;
+    padding: 1px 5px;
+    border-radius: 4px;
+    background: rgba(127,127,127,.14);
+  }
+  a { color: var(--accent); text-decoration: none; border-bottom: 1px solid currentColor; }
+</style>
+</head>
+<body>
+<main>
+  <h1>kike<span class="dot">.</span>loc.cc</h1>
+  <p>站点已上线，托管于 GitHub Pages。</p>
+  <hr>
+  <ul>
+    <li>DNS：Yunamo 托管 <code>loc.cc</code></li>
+    <li>记录：<code>CNAME → &lt;用户名&gt;.github.io</code></li>
+    <li>证书：启用 Enforce HTTPS 后由 GitHub 自动签发</li>
+  </ul>
+</main>
+</body>
+</html>
